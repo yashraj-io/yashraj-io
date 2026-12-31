@@ -12,9 +12,9 @@ Welcome to my GitHub profile! I'm a Computer Science student passionate about te
 
 ### 🛠️ Technologies & Tools
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=html,css,js,python,java,c,git,github,vscode](https://skillicons.dev/icons?i=html,css,js,python,java,c,git,github,vscode)" />
-\</p>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=html,css,js,python,java,c,git,github,vscode" />
+</p>
 
 ### 📌 What I'm Working On
 
@@ -29,12 +29,14 @@ Welcome to my GitHub profile! I'm a Computer Science student passionate about te
   <img height="165" src="https://github-stats-extended.vercel.app/api?username=yashraj-io&show_icons=true&theme=tokyonight&hide_border=true" />
   <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=yashraj-io&layout=compact&theme=tokyonight&hide_border=true" />
 </p>
-### 🤝 Connect With Me
-
-- GitHub: [@yashraj-io](https://github.com/yashraj-io)
-- LinkedIn: [Add your LinkedIn URL here]
 
 ---
 
-⭐ Thanks for visiting my profile! Feel free to explore my repositories.
+### 🤝 Connect With Me
+
+- 💻 GitHub: [@yashraj-io](https://github.com/yashraj-io)
+- 💼 LinkedIn: [Add your LinkedIn URL]
+
+⭐ Thanks for visiting my profile!
+
 
